@@ -1,0 +1,59 @@
+{
+  "pack": "afterdark_assets_paczka_1",
+  "version": "1.0",
+  "avatars": {
+    "nyx": [
+      "neutral",
+      "smirk",
+      "laugh",
+      "angry",
+      "shocked",
+      "tired",
+      "warm",
+      "scheming",
+      "facepalm",
+      "disgusted",
+      "wink",
+      "chill",
+      "flirt",
+      "blush",
+      "tipsy",
+      "shush",
+      "pout",
+      "gossip"
+    ],
+    "vespera": [
+      "neutral",
+      "smirk",
+      "laugh",
+      "angry",
+      "shocked",
+      "tired",
+      "facepalm",
+      "disgusted",
+      "wink",
+      "chill",
+      "warm",
+      "scheming",
+      "flirt",
+      "blush",
+      "tipsy",
+      "shush",
+      "pout",
+      "gossip"
+    ],
+    "minerva": [
+      "neutral",
+      "smirk",
+      "laugh",
+      "angry",
+      "shocked",
+      "warm"
+    ]
+  },
+  "scenes": [
+    "kanapa_nyx_hermes_apollo",
+    "nyx_w_kuzni_hefajstosa",
+    "stolik_hades_minerva_orfeusz"
+  ]
+}
